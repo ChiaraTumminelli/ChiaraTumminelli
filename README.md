@@ -1,8 +1,8 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:171229,55:41216f,100:8547c2&amp;height=175&amp;section=header&amp;text=Chiara%20Tumminelli&amp;fontSize=42&amp;fontColor=ffffff&amp;fontAlignY=38" alt="Chiara Tumminelli">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:15171b,56:27282d,100:a82c40&amp;height=175&amp;section=header&amp;text=Chiara%20Tumminelli&amp;fontSize=42&amp;fontColor=ffffff&amp;fontAlignY=38" alt="Chiara Tumminelli">
 </p>
 
-<h3 align="center">Full-stack developer · AI graduate student</h3>
+<h3 align="center">Full-stack developer · MSc student in Computer Science (AI)</h3>
 
 <p align="center">
   Turin, Italy&nbsp; · &nbsp;<a href="https://www.linkedin.com/in/chiara-tumminelli-020436189/">LinkedIn</a>&nbsp; · &nbsp;<a href="https://github.com/ChiaraTumminelli?tab=repositories">Repositories</a>
@@ -12,9 +12,16 @@
 
 I’m a full-stack developer at Reply and a master’s student in Computer Science at the University of Turin, where I focus on artificial intelligence. I enjoy building web applications, automating repetitive workflows, and exploring how intelligent agents can help with everyday tasks.
 
-| Web development | Automation | Data & AI |
-| :--- | :--- | :--- |
-| Java · JavaScript · TypeScript | Python · Playwright | R · Statistics · Intelligent agents |
+## Tech stack
+
+| Area | Technologies |
+| :--- | :--- |
+| **Frontend** | TypeScript, JavaScript, HTML, CSS |
+| **Backend** | Java, Python, Apache Tomcat, REST APIs |
+| **Databases** | Oracle Database, SQLite, SQL |
+| **Automation & testing** | Playwright, Chromium, Bash |
+| **Dev tools & runtime** | Git, GitHub, Linux (Ubuntu), PM2 |
+| **Data & AI** | R, Python, AWS Bedrock, intelligent agents |
 
 ## Featured project
 
